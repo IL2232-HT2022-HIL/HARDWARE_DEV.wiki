@@ -29,6 +29,7 @@
 |                     |           |            |         |                |
 | HiL_LIS2DW12TR_Int1 | CN12      | 33         | PA10    |                |
 | HiL_LIS2DW12TR_Int2 | CN12      | 29         | PB5     |                |
+|                     |           |            |         |                |
 | HiL_Disp_Data-Instr | CN11      | 47         | PE3     |                |
 | HiL_Disp_CS         | CN12      | 49         | PE12    |                |
 | HiL_Disp_Reset      | CN11      | 31         | PH1     |                |
@@ -41,5 +42,6 @@
 |                     |           |            |         |                |
 | HiL_CAN1_TX         | CN11      | 55         | PD1     | CAN1_TX        |
 | HiL_CAN1_RX         | CN11      | 57         | PD0     | CAN1_RX        |
+|                     |           |            |         |                |
 | HiL_SPI3_MOSI       | CN12      | 22         | PB2     | SPI3_MOSI      |
 | HiL_SPI3_SCK        | CN11      | 01         | PC10    | SPI3_SCK       |
