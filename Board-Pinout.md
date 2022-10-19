@@ -29,8 +29,8 @@
 | HiL_USR_LED1        | CN11      | 28         | PA0     | INPUT**        |
 | HiL_USR_LED2        | CN11      | 34         | PB0     | INPUT**        |
 |                     |           |            |         |                |
-| HiL_LIS2DW12TR_Int1 | CN12      | 33         | PA10    |                |
-| HiL_LIS2DW12TR_Int2 | CN12      | 29         | PB5     |                |
+| HiL_LIS2DW12TR_Int1 | CN12      | 33         | PA10    | PUSH PULL      |
+| HiL_LIS2DW12TR_Int2 | CN12      | 29         | PB5     | PUSH PULL      |
 |                     |           |            |         |                |
 | HiL_Disp_Data-Instr | CN11      | 47         | PE3     |                |
 | HiL_Disp_CS         | CN12      | 49         | PE12    |                |
