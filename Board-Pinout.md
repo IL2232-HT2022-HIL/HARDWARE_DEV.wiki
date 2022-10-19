@@ -18,7 +18,7 @@
 | HiL_TL3_Car         | CN11      | 17         | PA15    | PUSH PULL      |
 | HiL_TL4_Car         | CN11      | 4          | PD2     | PUSH PULL      |
 |                     |           |            |         |                |
-| HiL_Poti            | CN11      | 32         | PA4     | DAC            |
+| HiL_Poti            | CN11      | 32         | PA4     | DAC_OUT1       |
 |                     |           |            |         |                |    
 | HiL_595_DS          | CN11      | 45         | PD7     | SPI1_MOSI      |
 | HiL_595_Enable      | CN12      | 52         | PE9     | INPUT CAPTURE  |
