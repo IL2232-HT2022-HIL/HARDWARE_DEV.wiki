@@ -22,9 +22,9 @@
 |                     |           |            |         |                |    
 | HiL_595_DS          | CN11      | 45         | PD7     | SPI1_MOSI      |
 | HiL_595_Enable      | CN11      | 29         | PH0     |                |
-| HiL_595_STCP        | CN11      | 35         | PC2     |                |
+| HiL_595_STCP        | CN11      | 35         | PC2     | GENERIC INPUT  |
 | HiL_595_SHCP        | CN12      | 31         | PB3     | SPI1_SCK       |
-| HiL_595_Reset       | CN11      | 27         | PC15    |                |
+| HiL_595_Reset       | CN11      | 27         | PC15    | GENERIC INPUT  |
 |                     |           |            |         |                |
 | HiL_USR_LED1        | CN11      | 28         | PA0     | INPUT**        |
 | HiL_USR_LED2        | CN11      | 34         | PB0     | INPUT**        |
