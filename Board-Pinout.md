@@ -34,7 +34,7 @@
 |                     |           |            |         |                |
 | HiL_Disp_Data-Instr | CN11      | 47         | PE3     | INPUT          |
 | HiL_Disp_CS         | CN12      | 49         | PE12    | INPUT          |
-| HiL_Disp_Reset      | CN11      | 31         | PH1     | INPUT          |
+| HiL_Disp_Reset      | CN11      | 38         | PC0     | INPUT          |
 |                     |           |            |         |                |
 | HiL_UART7_RX        | CN12      | 44         | PE7     | UART7_RX       |
 | HiL_UART7_TX        | CN12      | 40         | PE8     | UART7_TX       |
