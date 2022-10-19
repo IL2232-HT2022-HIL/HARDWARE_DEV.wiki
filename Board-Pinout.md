@@ -26,15 +26,15 @@
 | HiL_595_SHCP        | CN12      | 31         | PB3     | SPI1_SCK       |
 | HiL_595_Reset       | CN11      | 27         | PC15    | GENERIC INPUT  |
 |                     |           |            |         |                |
-| HiL_USR_LED1        | CN11      | 28         | PA0     | INPUT**        |
-| HiL_USR_LED2        | CN11      | 34         | PB0     | INPUT**        |
+| HiL_USR_LED1        | CN11      | 28         | PA0     | INPUT          |
+| HiL_USR_LED2        | CN11      | 34         | PB0     | INPUT          |
 |                     |           |            |         |                |
 | HiL_LIS2DW12TR_Int1 | CN12      | 33         | PA10    | PUSH PULL      |
 | HiL_LIS2DW12TR_Int2 | CN12      | 29         | PB5     | PUSH PULL      |
 |                     |           |            |         |                |
-| HiL_Disp_Data-Instr | CN11      | 47         | PE3     |                |
-| HiL_Disp_CS         | CN12      | 49         | PE12    |                |
-| HiL_Disp_Reset      | CN11      | 31         | PH1     |                |
+| HiL_Disp_Data-Instr | CN11      | 47         | PE3     | INPUT          |
+| HiL_Disp_CS         | CN12      | 49         | PE12    | INPUT          |
+| HiL_Disp_Reset      | CN11      | 31         | PH1     | INPUT          |
 |                     |           |            |         |                |
 | HiL_UART7_RX        | CN12      | 44         | PE7     | UART7_RX       |
 | HiL_UART7_TX        | CN12      | 40         | PE8     | UART7_TX       |
