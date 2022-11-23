@@ -62,3 +62,11 @@
 | RMII_RXD0           | CN12      | 34         | PC4     | RMII_RXD0      |
 | RMII_MDIO           | CN12      | 35         | PA2     | RMII_MDIO      |
 
+
+# FOR HIL BOARD CONFIGURATION: USB PORT SIGNALS
+
+| SIGNAL NAME         | CONNECTOR | PIN NUMBER | F7 PIN  | CONFIGURATION  |
+|---------------------|-----------|------------|---------|----------------|
+| USB_OTH_FS_DM       |CN12       | 14         | PA11    | USB_OTH_FS_DM  |
+| USB_OTH_FS_DP       |CN12       | 12         | PA12    | USB_OTH_FS_DP  |
+
