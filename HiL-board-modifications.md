@@ -2,7 +2,7 @@ In order to have the functionality desired from the STM32F767ZI, we've done a se
 
 The modifications solve two problems:
 1. The board requires a crystal oscillator for USB-functionality. This crystal is also beneficial for stability if ethernet functionality is implemented in the future.
-2. The required pins for SPI communications were by hardware not configured for GPIO use.
+2. The required pins for SPI communications were by hardware not configured for GPIO use and were thereby unavailable for SPI use.
 
 For these modifications we consulted the user manual UM1974 for the STM32 Nucleo-144 boards.
 
