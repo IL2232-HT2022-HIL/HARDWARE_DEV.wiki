@@ -70,3 +70,9 @@
 | USB_OTH_FS_DM       |CN12       | 14         | PA11    | USB_OTH_FS_DM  |
 | USB_OTH_FS_DP       |CN12       | 12         | PA12    | USB_OTH_FS_DP  |
 
+
+# FOR HIL BOARD CONFIGURATION: DEBUGGING AID
+| SIGNAL NAME         | CONNECTOR | PIN NUMBER | F7 PIN  | CONFIGURATION  |
+|---------------------|-----------|------------|---------|----------------|
+| TMS                 |CN11       | 13         | PA13    | SYS_JMTS-SWDIO |
+
